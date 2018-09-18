@@ -2,7 +2,8 @@
 
 ## Branches:
 - adsk_contrib/master: Clone of ILM master. Sub-branches are WIP additions for core.
-- adsk_contrib/shaderx: In progress for ShaderX code. Generator in MaterialXShaderGen library. Support MaterialXView library for validation. Sub-branches are WIP additions for ShaderX.
+- adsk_contrib/shaderx: In progress stable version of ShaderX. Generator in MaterialXShaderGen library. Support MaterialXView library for validation. 
+- adks_contrib/dev: Develop branch of of adsk_contrib/shaderx. Additional branches are WIP additions for to /dev.
 
 ## Usage
 Use of this code and libraries is subject to the terms of the Autodesk license agreement provided at the time of installation or download, or which otherwise accompanies this software in either electronic or hard copy form.
