@@ -2,7 +2,7 @@
 
 ## Branches:
 - adsk_contrib/master: Clone of ILM master. Sub-branches are WIP additions for core.
-- adsk_contrib/shaderx: In progress stable version of ShaderX. Generator in MaterialXShaderGen library. Support MaterialXRender library for validation. 
+- adsk_contrib/shaderx: In progress stable version of ShaderX. Generator in MaterialXShaderGen library. Support MaterialXRender library for validation. https://travis-ci.org/autodesk-forks/MaterialX.svg?branch=adsk_contrib/shaderx
 - adks_contrib/dev: Development branch of adsk_contrib/shaderx. Additional branches are WIP additions based off of /dev.
 
 ## Usage
