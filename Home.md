@@ -1,7 +1,9 @@
 # Autodesk MaterialX Contribution Fork
 
+## This fork is in the process of being sync'ed to 1.38 release.
+
 ## Branches:
-- adsk_contrib/master: Clone of the latest LucasFilm specification branch (e.g. v1.38). 
+- main: Clone of the latest LucasFilm specification branch (e.g. v1.38 or main). 
 - adks_contrib/dev: Autodesk development branch. Additional branches are WIP additions based off of /dev. 
 - ![Linux build](https://github.com/autodesk-forks/MaterialX/workflows/build_linux/badge.svg?branch=adsk_contrib%2Fdev)
 - ![Windows build](https://github.com/autodesk-forks/MaterialX/workflows/build_windows/badge.svg?branch=adsk_contrib%2Fdev)
